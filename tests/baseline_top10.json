@@ -1,0 +1,1121 @@
+{
+  "meta": {
+    "source": "app.py get_recommendations() logic replicated read-only; no app files modified",
+    "dataset": "model/tmdb.csv",
+    "tfidf": {
+      "stop_words": "english",
+      "analyzer": "word",
+      "matrix_shape": [
+        4803,
+        11520
+      ]
+    },
+    "cosine_sim_shape": [
+      4803,
+      4803
+    ],
+    "sample_count": 20
+  },
+  "samples": [
+    {
+      "input_title": "Avatar",
+      "top10": [
+        {
+          "movie_index": 2403,
+          "title": "Aliens",
+          "score": 0.267104444324318
+        },
+        {
+          "movie_index": 206,
+          "title": "Clash of the Titans",
+          "score": 0.2043977729299311
+        },
+        {
+          "movie_index": 587,
+          "title": "The Abyss",
+          "score": 0.1702453545675635
+        },
+        {
+          "movie_index": 43,
+          "title": "Terminator Salvation",
+          "score": 0.16736928756249667
+        },
+        {
+          "movie_index": 132,
+          "title": "Wrath of the Titans",
+          "score": 0.16463610698207928
+        },
+        {
+          "movie_index": 282,
+          "title": "True Lies",
+          "score": 0.16463455425634738
+        },
+        {
+          "movie_index": 1448,
+          "title": "Sabotage",
+          "score": 0.1625325510175419
+        },
+        {
+          "movie_index": 47,
+          "title": "Star Trek Into Darkness",
+          "score": 0.16127048769900165
+        },
+        {
+          "movie_index": 3439,
+          "title": "The Terminator",
+          "score": 0.1608623574715653
+        },
+        {
+          "movie_index": 3184,
+          "title": "The Ice Pirates",
+          "score": 0.16039621106538002
+        }
+      ]
+    },
+    {
+      "input_title": "Spectre",
+      "top10": [
+        {
+          "movie_index": 29,
+          "title": "Skyfall",
+          "score": 0.5476791213796185
+        },
+        {
+          "movie_index": 11,
+          "title": "Quantum of Solace",
+          "score": 0.2990657573889715
+        },
+        {
+          "movie_index": 1769,
+          "title": "Spy Kids: All the Time in the World",
+          "score": 0.233764930226934
+        },
+        {
+          "movie_index": 354,
+          "title": "The Girl with the Dragon Tattoo",
+          "score": 0.2236113299695342
+        },
+        {
+          "movie_index": 252,
+          "title": "The Green Hornet",
+          "score": 0.19098836257394716
+        },
+        {
+          "movie_index": 4638,
+          "title": "Amidst the Devil's Wings",
+          "score": 0.18822501835899824
+        },
+        {
+          "movie_index": 219,
+          "title": "Charlie's Angels: Full Throttle",
+          "score": 0.18283710969707853
+        },
+        {
+          "movie_index": 1234,
+          "title": "The Art of War",
+          "score": 0.18217050370009263
+        },
+        {
+          "movie_index": 1084,
+          "title": "The Glimmer Man",
+          "score": 0.17753782198164614
+        },
+        {
+          "movie_index": 62,
+          "title": "The Legend of Tarzan",
+          "score": 0.16727041527689795
+        }
+      ]
+    },
+    {
+      "input_title": "John Carter",
+      "top10": [
+        {
+          "movie_index": 270,
+          "title": "The Martian",
+          "score": 0.26507368766472794
+        },
+        {
+          "movie_index": 2964,
+          "title": "The Last Days on Mars",
+          "score": 0.19968376079235997
+        },
+        {
+          "movie_index": 369,
+          "title": "Lara Croft Tomb Raider: The Cradle of Life",
+          "score": 0.18680942202460776
+        },
+        {
+          "movie_index": 4401,
+          "title": "The Helix... Loaded",
+          "score": 0.18634806881524194
+        },
+        {
+          "movie_index": 373,
+          "title": "Mission to Mars",
+          "score": 0.18005050547891305
+        },
+        {
+          "movie_index": 27,
+          "title": "Battleship",
+          "score": 0.17798325720267902
+        },
+        {
+          "movie_index": 487,
+          "title": "Red Planet",
+          "score": 0.1748229396004576
+        },
+        {
+          "movie_index": 1158,
+          "title": "Lone Survivor",
+          "score": 0.17450807116564276
+        },
+        {
+          "movie_index": 1402,
+          "title": "Black Knight",
+          "score": 0.17076351316911434
+        },
+        {
+          "movie_index": 275,
+          "title": "Minority Report",
+          "score": 0.16339656675237726
+        }
+      ]
+    },
+    {
+      "input_title": "Tangled",
+      "top10": [
+        {
+          "movie_index": 578,
+          "title": "Alvin and the Chipmunks: The Squeakquel",
+          "score": 0.22688979412900329
+        },
+        {
+          "movie_index": 1589,
+          "title": "Racing Stripes",
+          "score": 0.22641936171722005
+        },
+        {
+          "movie_index": 4486,
+          "title": "Naturally Native",
+          "score": 0.17571433911152484
+        },
+        {
+          "movie_index": 3670,
+          "title": "Running Forever",
+          "score": 0.16954106388598786
+        },
+        {
+          "movie_index": 2432,
+          "title": "American Dreamz",
+          "score": 0.16722281027207897
+        },
+        {
+          "movie_index": 42,
+          "title": "Toy Story 3",
+          "score": 0.1660437997176282
+        },
+        {
+          "movie_index": 4178,
+          "title": "Higher Ground",
+          "score": 0.15720975418372493
+        },
+        {
+          "movie_index": 390,
+          "title": "Hotel Transylvania",
+          "score": 0.1541326310342543
+        },
+        {
+          "movie_index": 254,
+          "title": "The Smurfs",
+          "score": 0.1481370696601323
+        },
+        {
+          "movie_index": 1481,
+          "title": "Thunder and the House of Magic",
+          "score": 0.1476855398775877
+        }
+      ]
+    },
+    {
+      "input_title": "The Avengers",
+      "top10": [
+        {
+          "movie_index": 7,
+          "title": "Avengers: Age of Ultron",
+          "score": 0.629528348953754
+        },
+        {
+          "movie_index": 26,
+          "title": "Captain America: Civil War",
+          "score": 0.46128276106105487
+        },
+        {
+          "movie_index": 85,
+          "title": "Captain America: The Winter Soldier",
+          "score": 0.3601435118703404
+        },
+        {
+          "movie_index": 79,
+          "title": "Iron Man 2",
+          "score": 0.3112075604490576
+        },
+        {
+          "movie_index": 169,
+          "title": "Captain America: The First Avenger",
+          "score": 0.2812601083492169
+        },
+        {
+          "movie_index": 174,
+          "title": "The Incredible Hulk",
+          "score": 0.2625099793089952
+        },
+        {
+          "movie_index": 421,
+          "title": "Zodiac",
+          "score": 0.24548205972860182
+        },
+        {
+          "movie_index": 1294,
+          "title": "Serenity",
+          "score": 0.24233908368019083
+        },
+        {
+          "movie_index": 1382,
+          "title": "TMNT",
+          "score": 0.22091681716955153
+        },
+        {
+          "movie_index": 4129,
+          "title": "London",
+          "score": 0.2154279657248433
+        }
+      ]
+    },
+    {
+      "input_title": "Titanic",
+      "top10": [
+        {
+          "movie_index": 1081,
+          "title": "Revolutionary Road",
+          "score": 0.2580671833257781
+        },
+        {
+          "movie_index": 609,
+          "title": "Escape Plan",
+          "score": 0.16209105546485084
+        },
+        {
+          "movie_index": 282,
+          "title": "True Lies",
+          "score": 0.16183548179380486
+        },
+        {
+          "movie_index": 3097,
+          "title": "Swept Away",
+          "score": 0.16010567159665293
+        },
+        {
+          "movie_index": 3439,
+          "title": "The Terminator",
+          "score": 0.15812741888536042
+        },
+        {
+          "movie_index": 818,
+          "title": "Captain Phillips",
+          "score": 0.15484981092265265
+        },
+        {
+          "movie_index": 2403,
+          "title": "Aliens",
+          "score": 0.1541815898034435
+        },
+        {
+          "movie_index": 984,
+          "title": "Into the Blue",
+          "score": 0.15258173282206172
+        },
+        {
+          "movie_index": 3695,
+          "title": "The Blue Lagoon",
+          "score": 0.1509989189368473
+        },
+        {
+          "movie_index": 587,
+          "title": "The Abyss",
+          "score": 0.1476618847507793
+        }
+      ]
+    },
+    {
+      "input_title": "Jurassic World",
+      "top10": [
+        {
+          "movie_index": 4470,
+          "title": "Safety Not Guaranteed",
+          "score": 0.21781418977128303
+        },
+        {
+          "movie_index": 508,
+          "title": "The Lost World: Jurassic Park",
+          "score": 0.20280901917161726
+        },
+        {
+          "movie_index": 94,
+          "title": "Guardians of the Galaxy",
+          "score": 0.20001547977976752
+        },
+        {
+          "movie_index": 967,
+          "title": "Hereafter",
+          "score": 0.18996308989760063
+        },
+        {
+          "movie_index": 675,
+          "title": "Jurassic Park",
+          "score": 0.1877452925404906
+        },
+        {
+          "movie_index": 4401,
+          "title": "The Helix... Loaded",
+          "score": 0.18363006109162971
+        },
+        {
+          "movie_index": 1377,
+          "title": "Species",
+          "score": 0.17777708757186828
+        },
+        {
+          "movie_index": 744,
+          "title": "The Lego Movie",
+          "score": 0.16706013581233406
+        },
+        {
+          "movie_index": 4198,
+          "title": "The Lunchbox",
+          "score": 0.16607936727389866
+        },
+        {
+          "movie_index": 216,
+          "title": "Life of Pi",
+          "score": 0.16555972328636182
+        }
+      ]
+    },
+    {
+      "input_title": "The Dark Knight Rises",
+      "top10": [
+        {
+          "movie_index": 65,
+          "title": "The Dark Knight",
+          "score": 0.6105360766153443
+        },
+        {
+          "movie_index": 119,
+          "title": "Batman Begins",
+          "score": 0.603075864258136
+        },
+        {
+          "movie_index": 1196,
+          "title": "The Prestige",
+          "score": 0.43768635842993303
+        },
+        {
+          "movie_index": 4638,
+          "title": "Amidst the Devil's Wings",
+          "score": 0.23622215756288356
+        },
+        {
+          "movie_index": 2793,
+          "title": "The Killer Inside Me",
+          "score": 0.1968132927688198
+        },
+        {
+          "movie_index": 1033,
+          "title": "Insomnia",
+          "score": 0.18490901317634598
+        },
+        {
+          "movie_index": 95,
+          "title": "Interstellar",
+          "score": 0.17510246699913568
+        },
+        {
+          "movie_index": 1775,
+          "title": "The Statement",
+          "score": 0.17127899239132185
+        },
+        {
+          "movie_index": 96,
+          "title": "Inception",
+          "score": 0.16427239952005732
+        },
+        {
+          "movie_index": 739,
+          "title": "London Has Fallen",
+          "score": 0.16380321422117078
+        }
+      ]
+    },
+    {
+      "input_title": "Iron Man 3",
+      "top10": [
+        {
+          "movie_index": 79,
+          "title": "Iron Man 2",
+          "score": 0.40653348274331785
+        },
+        {
+          "movie_index": 2625,
+          "title": "Kiss Kiss Bang Bang",
+          "score": 0.29504789485333194
+        },
+        {
+          "movie_index": 4401,
+          "title": "The Helix... Loaded",
+          "score": 0.18611260347190312
+        },
+        {
+          "movie_index": 26,
+          "title": "Captain America: Civil War",
+          "score": 0.18060626564852522
+        },
+        {
+          "movie_index": 7,
+          "title": "Avengers: Age of Ultron",
+          "score": 0.17680691845167132
+        },
+        {
+          "movie_index": 16,
+          "title": "The Avengers",
+          "score": 0.17537033187686513
+        },
+        {
+          "movie_index": 1116,
+          "title": "The Firm",
+          "score": 0.1752437592823843
+        },
+        {
+          "movie_index": 238,
+          "title": "Teenage Mutant Ninja Turtles",
+          "score": 0.16803607558370898
+        },
+        {
+          "movie_index": 68,
+          "title": "Iron Man",
+          "score": 0.16583394844858843
+        },
+        {
+          "movie_index": 373,
+          "title": "Mission to Mars",
+          "score": 0.15404747721484807
+        }
+      ]
+    },
+    {
+      "input_title": "Frozen",
+      "top10": [
+        {
+          "movie_index": 674,
+          "title": "Astro Boy",
+          "score": 0.2263412000842313
+        },
+        {
+          "movie_index": 1984,
+          "title": "The Thief and the Cobbler",
+          "score": 0.17922447383614765
+        },
+        {
+          "movie_index": 32,
+          "title": "Alice in Wonderland",
+          "score": 0.16594965593980268
+        },
+        {
+          "movie_index": 3670,
+          "title": "Running Forever",
+          "score": 0.16332504482298135
+        },
+        {
+          "movie_index": 2116,
+          "title": "The Jungle Book 2",
+          "score": 0.1462230867321675
+        },
+        {
+          "movie_index": 833,
+          "title": "Shanghai Noon",
+          "score": 0.1455521308336559
+        },
+        {
+          "movie_index": 1263,
+          "title": "Big Miracle",
+          "score": 0.14020959088157048
+        },
+        {
+          "movie_index": 2438,
+          "title": "The Illusionist",
+          "score": 0.13789774597415538
+        },
+        {
+          "movie_index": 251,
+          "title": "Gulliver's Travels",
+          "score": 0.1368542049412499
+        },
+        {
+          "movie_index": 352,
+          "title": "Mulan",
+          "score": 0.13544879188915493
+        }
+      ]
+    },
+    {
+      "input_title": "Finding Nemo",
+      "top10": [
+        {
+          "movie_index": 2598,
+          "title": "The Muse",
+          "score": 0.24122472669741218
+        },
+        {
+          "movie_index": 57,
+          "title": "WALL·E",
+          "score": 0.22012635111062834
+        },
+        {
+          "movie_index": 3281,
+          "title": "The Secret of Kells",
+          "score": 0.185428917030667
+        },
+        {
+          "movie_index": 1062,
+          "title": "A Bug's Life",
+          "score": 0.16349484803376932
+        },
+        {
+          "movie_index": 3670,
+          "title": "Running Forever",
+          "score": 0.15808117646920072
+        },
+        {
+          "movie_index": 1424,
+          "title": "Concussion",
+          "score": 0.14172468901055676
+        },
+        {
+          "movie_index": 2240,
+          "title": "A Most Violent Year",
+          "score": 0.13972771300630027
+        },
+        {
+          "movie_index": 4,
+          "title": "John Carter",
+          "score": 0.1391455169101599
+        },
+        {
+          "movie_index": 3006,
+          "title": "Twilight Zone: The Movie",
+          "score": 0.13160621773975198
+        },
+        {
+          "movie_index": 3124,
+          "title": "The Reef",
+          "score": 0.13098162850075437
+        }
+      ]
+    },
+    {
+      "input_title": "The Matrix",
+      "top10": [
+        {
+          "movie_index": 123,
+          "title": "The Matrix Revolutions",
+          "score": 0.9657830404415806
+        },
+        {
+          "movie_index": 125,
+          "title": "The Matrix Reloaded",
+          "score": 0.9657830404415806
+        },
+        {
+          "movie_index": 93,
+          "title": "Terminator 3: Rise of the Machines",
+          "score": 0.38303159553091204
+        },
+        {
+          "movie_index": 1767,
+          "title": "Suspect Zero",
+          "score": 0.2877189884871573
+        },
+        {
+          "movie_index": 266,
+          "title": "I, Robot",
+          "score": 0.2865469001689137
+        },
+        {
+          "movie_index": 487,
+          "title": "Red Planet",
+          "score": 0.27857166853039483
+        },
+        {
+          "movie_index": 1725,
+          "title": "Blade Runner",
+          "score": 0.2708849693871116
+        },
+        {
+          "movie_index": 1306,
+          "title": "Dragon Nest: Warriors' Dawn",
+          "score": 0.2668915607059706
+        },
+        {
+          "movie_index": 1280,
+          "title": "Disturbia",
+          "score": 0.24931238674848233
+        },
+        {
+          "movie_index": 43,
+          "title": "Terminator Salvation",
+          "score": 0.246955158016746
+        }
+      ]
+    },
+    {
+      "input_title": "Inception",
+      "top10": [
+        {
+          "movie_index": 3530,
+          "title": "Don Jon",
+          "score": 0.3911753885985035
+        },
+        {
+          "movie_index": 1568,
+          "title": "Looper",
+          "score": 0.30930801625661347
+        },
+        {
+          "movie_index": 1452,
+          "title": "The Walk",
+          "score": 0.25282904328836125
+        },
+        {
+          "movie_index": 1431,
+          "title": "Premium Rush",
+          "score": 0.25130160298910276
+        },
+        {
+          "movie_index": 1107,
+          "title": "The Juror",
+          "score": 0.24877663504556502
+        },
+        {
+          "movie_index": 3339,
+          "title": "(500) Days of Summer",
+          "score": 0.24622587473716728
+        },
+        {
+          "movie_index": 3245,
+          "title": "50/50",
+          "score": 0.23905958998434104
+        },
+        {
+          "movie_index": 2739,
+          "title": "10 Things I Hate About You",
+          "score": 0.23575292141120865
+        },
+        {
+          "movie_index": 305,
+          "title": "Treasure Planet",
+          "score": 0.2261597574454651
+        },
+        {
+          "movie_index": 3390,
+          "title": "Hesher",
+          "score": 0.22440541266672479
+        }
+      ]
+    },
+    {
+      "input_title": "Interstellar",
+      "top10": [
+        {
+          "movie_index": 43,
+          "title": "Terminator Salvation",
+          "score": 0.25713425458175265
+        },
+        {
+          "movie_index": 3439,
+          "title": "The Terminator",
+          "score": 0.2552523738584239
+        },
+        {
+          "movie_index": 93,
+          "title": "Terminator 3: Rise of the Machines",
+          "score": 0.25221229878539264
+        },
+        {
+          "movie_index": 1446,
+          "title": "The Tree of Life",
+          "score": 0.250088717899159
+        },
+        {
+          "movie_index": 634,
+          "title": "The Matrix",
+          "score": 0.24539086445806807
+        },
+        {
+          "movie_index": 108,
+          "title": "Terminator Genisys",
+          "score": 0.24386436296943007
+        },
+        {
+          "movie_index": 270,
+          "title": "The Martian",
+          "score": 0.23814913290862214
+        },
+        {
+          "movie_index": 123,
+          "title": "The Matrix Revolutions",
+          "score": 0.23356853987327794
+        },
+        {
+          "movie_index": 125,
+          "title": "The Matrix Reloaded",
+          "score": 0.23356853987327794
+        },
+        {
+          "movie_index": 96,
+          "title": "Inception",
+          "score": 0.18584499064518623
+        }
+      ]
+    },
+    {
+      "input_title": "Toy Story 3",
+      "top10": [
+        {
+          "movie_index": 1541,
+          "title": "Toy Story",
+          "score": 0.4430773744063403
+        },
+        {
+          "movie_index": 1612,
+          "title": "Larry Crowne",
+          "score": 0.2922492377788477
+        },
+        {
+          "movie_index": 343,
+          "title": "Toy Story 2",
+          "score": 0.28633544866311395
+        },
+        {
+          "movie_index": 178,
+          "title": "Rango",
+          "score": 0.23088290844321513
+        },
+        {
+          "movie_index": 533,
+          "title": "Monster House",
+          "score": 0.22690276581325725
+        },
+        {
+          "movie_index": 4010,
+          "title": "That Thing You Do!",
+          "score": 0.18222661601344806
+        },
+        {
+          "movie_index": 1510,
+          "title": "1941",
+          "score": 0.18101608411181716
+        },
+        {
+          "movie_index": 927,
+          "title": "Christmas with the Kranks",
+          "score": 0.1753880544291958
+        },
+        {
+          "movie_index": 3670,
+          "title": "Running Forever",
+          "score": 0.17259821765198194
+        },
+        {
+          "movie_index": 725,
+          "title": "The Shaggy Dog",
+          "score": 0.16803376673918818
+        }
+      ]
+    },
+    {
+      "input_title": "The Lion King",
+      "top10": [
+        {
+          "movie_index": 1900,
+          "title": "The Adventures of Pinocchio",
+          "score": 0.19609286244497556
+        },
+        {
+          "movie_index": 734,
+          "title": "The Tale of Despereaux",
+          "score": 0.1613286170348737
+        },
+        {
+          "movie_index": 2048,
+          "title": "Darling Lili",
+          "score": 0.15668688348260326
+        },
+        {
+          "movie_index": 3670,
+          "title": "Running Forever",
+          "score": 0.15667134780519756
+        },
+        {
+          "movie_index": 1746,
+          "title": "Welcome Home Roscoe Jenkins",
+          "score": 0.15383168566156433
+        },
+        {
+          "movie_index": 2410,
+          "title": "Good Boy!",
+          "score": 0.15372044112444122
+        },
+        {
+          "movie_index": 4296,
+          "title": "You Can Count on Me",
+          "score": 0.1445743020583558
+        },
+        {
+          "movie_index": 2040,
+          "title": "The Glass House",
+          "score": 0.14342391537113697
+        },
+        {
+          "movie_index": 1245,
+          "title": "Colombiana",
+          "score": 0.14126540247510863
+        },
+        {
+          "movie_index": 4393,
+          "title": "Speedway Junky",
+          "score": 0.14076234792380604
+        }
+      ]
+    },
+    {
+      "input_title": "Skyfall",
+      "top10": [
+        {
+          "movie_index": 2,
+          "title": "Spectre",
+          "score": 0.5476791213796185
+        },
+        {
+          "movie_index": 11,
+          "title": "Quantum of Solace",
+          "score": 0.31027682915600663
+        },
+        {
+          "movie_index": 1769,
+          "title": "Spy Kids: All the Time in the World",
+          "score": 0.22895376250330937
+        },
+        {
+          "movie_index": 219,
+          "title": "Charlie's Angels: Full Throttle",
+          "score": 0.17907409870992383
+        },
+        {
+          "movie_index": 277,
+          "title": "Casino Royale",
+          "score": 0.17858040930100316
+        },
+        {
+          "movie_index": 2750,
+          "title": "No Good Deed",
+          "score": 0.1649360165471749
+        },
+        {
+          "movie_index": 2002,
+          "title": "Haywire",
+          "score": 0.1629480243232816
+        },
+        {
+          "movie_index": 425,
+          "title": "Mission: Impossible",
+          "score": 0.16284189711298142
+        },
+        {
+          "movie_index": 1081,
+          "title": "Revolutionary Road",
+          "score": 0.16058464283423166
+        },
+        {
+          "movie_index": 3582,
+          "title": "Mommie Dearest",
+          "score": 0.1598835402415199
+        }
+      ]
+    },
+    {
+      "input_title": "The Hobbit: An Unexpected Journey",
+      "top10": [
+        {
+          "movie_index": 19,
+          "title": "The Hobbit: The Battle of the Five Armies",
+          "score": 0.8992623154257816
+        },
+        {
+          "movie_index": 22,
+          "title": "The Hobbit: The Desolation of Smaug",
+          "score": 0.8586730966039164
+        },
+        {
+          "movie_index": 262,
+          "title": "The Lord of the Rings: The Fellowship of the Ring",
+          "score": 0.5996686410171078
+        },
+        {
+          "movie_index": 329,
+          "title": "The Lord of the Rings: The Return of the King",
+          "score": 0.3824323443532676
+        },
+        {
+          "movie_index": 330,
+          "title": "The Lord of the Rings: The Two Towers",
+          "score": 0.3824323443532676
+        },
+        {
+          "movie_index": 1686,
+          "title": "The Borrowers",
+          "score": 0.19744954070915854
+        },
+        {
+          "movie_index": 369,
+          "title": "Lara Croft Tomb Raider: The Cradle of Life",
+          "score": 0.1885274954482106
+        },
+        {
+          "movie_index": 107,
+          "title": "Warcraft",
+          "score": 0.18631918236602613
+        },
+        {
+          "movie_index": 327,
+          "title": "The Lovely Bones",
+          "score": 0.17821423909291645
+        },
+        {
+          "movie_index": 299,
+          "title": "Batman Forever",
+          "score": 0.17572610640069616
+        }
+      ]
+    },
+    {
+      "input_title": "Man of Steel",
+      "top10": [
+        {
+          "movie_index": 9,
+          "title": "Batman v Superman: Dawn of Justice",
+          "score": 0.5880842559779251
+        },
+        {
+          "movie_index": 870,
+          "title": "Superman II",
+          "score": 0.2866535775862216
+        },
+        {
+          "movie_index": 813,
+          "title": "Superman",
+          "score": 0.28283912454189997
+        },
+        {
+          "movie_index": 10,
+          "title": "Superman Returns",
+          "score": 0.27391099973892563
+        },
+        {
+          "movie_index": 163,
+          "title": "Watchmen",
+          "score": 0.2737174567875581
+        },
+        {
+          "movie_index": 41,
+          "title": "Green Lantern",
+          "score": 0.26802158428291123
+        },
+        {
+          "movie_index": 1296,
+          "title": "Superman III",
+          "score": 0.22723338829743817
+        },
+        {
+          "movie_index": 547,
+          "title": "Sucker Punch",
+          "score": 0.22545843480535202
+        },
+        {
+          "movie_index": 2433,
+          "title": "Superman IV: The Quest for Peace",
+          "score": 0.2170145714996089
+        },
+        {
+          "movie_index": 531,
+          "title": "The Man from U.N.C.L.E.",
+          "score": 0.20517813276231336
+        }
+      ]
+    },
+    {
+      "input_title": "Gravity",
+      "top10": [
+        {
+          "movie_index": 1951,
+          "title": "Space Dogs",
+          "score": 0.2551065505039456
+        },
+        {
+          "movie_index": 2168,
+          "title": "Appaloosa",
+          "score": 0.22345694824388423
+        },
+        {
+          "movie_index": 3472,
+          "title": "Pollock",
+          "score": 0.20631032744084327
+        },
+        {
+          "movie_index": 1473,
+          "title": "The Astronaut's Wife",
+          "score": 0.19127421765936675
+        },
+        {
+          "movie_index": 795,
+          "title": "Leatherheads",
+          "score": 0.18870560907881737
+        },
+        {
+          "movie_index": 586,
+          "title": "The Monuments Men",
+          "score": 0.18634741614538416
+        },
+        {
+          "movie_index": 510,
+          "title": "Children of Men",
+          "score": 0.1856975058608564
+        },
+        {
+          "movie_index": 1994,
+          "title": "The Ides of March",
+          "score": 0.18462516792553568
+        },
+        {
+          "movie_index": 158,
+          "title": "Star Trek",
+          "score": 0.17927910724126264
+        },
+        {
+          "movie_index": 228,
+          "title": "Oblivion",
+          "score": 0.1723556787864345
+        }
+      ]
+    }
+  ]
+}
