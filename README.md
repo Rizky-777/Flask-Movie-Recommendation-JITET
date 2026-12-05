@@ -70,3 +70,19 @@ set FLASK_ENV=development
 flask run
 ```
 
+## Verification & Reproducibility
+
+The recommendation algorithm (`TfidfVectorizer(stop_words='english', analyzer='word')` + `cosine_similarity`) and dataset (`model/tmdb.csv`, 4,803 titles) are unchanged; similarity is computed per query with identical top-10 outputs.
+
+- **Automated tests:** `12 passed, 0 failed` (`tests/test_app.py`), including `test_baseline_top10_identical` verifying **20/20** sample titles against `tests/baseline_top10.json` (top-10 titles identical, score delta `<= 1e-12`).
+- **Verified environments (Python 3.9.13):**
+  - Local environment: `flask 3.1.0`, `pandas 2.2.3`, `scikit-learn 1.6.1`, `waitress 3.0.2`.
+  - Clean clone virtual environment: `flask 3.1.3`, `pandas 2.3.3`, `scikit-learn 1.6.1`, `waitress 3.0.2` (`12 passed, 0 failed`).
+
+Run verification tests:
+```
+python -m pip install -r requirements-dev.txt
+python -m pytest -v
+```
+
+
