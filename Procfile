@@ -1,1 +1,1 @@
-web: gunicorn app:app
+web: python -m waitress --host=0.0.0.0 --port=8080 app:app
